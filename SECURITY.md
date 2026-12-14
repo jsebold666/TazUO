@@ -15,7 +15,7 @@ TazUO ships frequent releases. Security fixes go into the next release, so pleas
 
 Report them privately through GitHub:
 
-1. Go to the [Security tab](https://github.com/PlayTazUO/TazUO/security) of this repository.
+1. Go to the [Security tab](https://github.com/jsebold666/TazUO/security) of this repository.
 2. Click **Report a vulnerability**.
 3. Fill in the form.
 
